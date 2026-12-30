@@ -90,6 +90,7 @@ export default function GoogleLoginButton({
         theme="outline"
         size="large"
         text="continue_with"
+        use_fedcm_for_button={false}
         shape="rectangular"
         width="350"
       />
